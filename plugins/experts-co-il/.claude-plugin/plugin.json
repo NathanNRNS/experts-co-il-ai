@@ -1,0 +1,17 @@
+{
+  "name": "experts-co-il",
+  "version": "1.0.0",
+  "description": "Find local professionals in Israel with Google ratings, reported availability, public reviews, and sourced price ranges.",
+  "author": {
+    "name": "Experts",
+    "email": "mail@experts.co.il"
+  },
+  "homepage": "https://experts.co.il/developers",
+  "keywords": [
+    "israel",
+    "local-services",
+    "hebrew",
+    "professional-search"
+  ],
+  "privacyPolicyUrl": "https://experts.co.il/privacy"
+}

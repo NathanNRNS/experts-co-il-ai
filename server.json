@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "il.co.experts/professionals",
+  "title": "המומחים (experts.co.il)",
+  "description": "Find rated local professionals in Israel: Google rating, availability and sourced prices.",
+  "version": "1.0.0",
+  "websiteUrl": "https://experts.co.il",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://experts.co.il/mcp" }
+  ]
+}

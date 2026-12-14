@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "experts-co-il": {
+      "url": "https://experts.co.il/mcp",
+      "type": "streamableHttp"
+    }
+  }
+}

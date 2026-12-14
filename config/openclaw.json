@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "experts-co-il": {
+        "url": "https://experts.co.il/mcp",
+        "transport": "streamable-http"
+      }
+    }
+  }
+}

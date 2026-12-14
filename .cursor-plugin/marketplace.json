@@ -1,0 +1,15 @@
+{
+  "name": "experts-co-il-marketplace",
+  "owner": {
+    "name": "Experts"
+  },
+  "plugins": [
+    {
+      "name": "experts-co-il",
+      "version": "1.0.0",
+      "description": "Find local professionals in Israel with Google ratings, reported availability, public reviews, and sourced price ranges.",
+      "source": "./plugins/experts-co-il"
+    }
+  ],
+  "description": "Tools for finding local professionals in Israel on Experts.co.il."
+}
