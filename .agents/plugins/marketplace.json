@@ -1,0 +1,20 @@
+{
+  "name": "experts-co-il-marketplace",
+  "interface": {
+    "displayName": "Experts.co.il"
+  },
+  "plugins": [
+    {
+      "name": "experts-co-il",
+      "source": {
+        "source": "local",
+        "path": "./plugins/experts-co-il"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Other"
+    }
+  ]
+}

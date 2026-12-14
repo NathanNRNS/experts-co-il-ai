@@ -12,6 +12,8 @@ In Claude Code, add the extracted repository folder using `claude plugin marketp
 
 In Antigravity CLI, install the local package with `agy plugin install ./plugins/experts-co-il` from the repository root.
 
+In Codex, add the extracted folder using `codex plugin marketplace add /path/to/marketplace-source` and install with `codex plugin add experts-co-il@experts-co-il-marketplace`.
+
 For other MCP clients, add the same endpoint as a remote HTTP server. The configuration samples cover Cline and OpenClaw. In OpenClaw, merge the MCP server entry into the gateway configuration and place the included skill in the configured skills directory.
 
 - [Install the MCP server in Kiro](https://kiro.dev/launch/mcp/add?name=experts-co-il&config=%7B%22url%22%3A%22https%3A%2F%2Fexperts.co.il%2Fmcp%22%7D)

@@ -13,5 +13,34 @@
     "local-services",
     "hebrew",
     "professional-search"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/experts-find-pro/SKILL.md",
+      "interface": {
+        "displayName": "המומחים experts.co.il",
+        "shortDescription": "Rated professionals in Israel",
+        "longDescription": "experts.co.il (המומחים) is an Israeli directory that compares local professionals and service providers across more than 200 fields, from plumbers, electricians and air-conditioning technicians to architects, appraisers and lawyers.\n\nWith this plugin ChatGPT can search professionals by service and city, show each professional's original Google rating (1 to 5) with the number of reviews, show whether the professional is available today, summarise what recent customers wrote, and give sourced price ranges in ILS for a service.\n\nThe plugin is read-only. It never returns phone numbers and never sends anything on the user's behalf. To contact a professional the user opens the profile link on experts.co.il.\n\nRanking may reflect city match, inquiries received, the site’s editorial score, distance, and Google rating. experts.co.il earns a referral commission from professionals when customers hire through the site.",
+        "developerName": "experts.co.il",
+        "category": "Other",
+        "capabilities": [
+          "Search professionals by service and city",
+          "Original Google rating and review count",
+          "Availability today",
+          "Sourced price ranges in ILS"
+        ],
+        "websiteURL": "https://experts.co.il/developers",
+        "supportURL": "https://experts.co.il/contact",
+        "privacyPolicyURL": "https://experts.co.il/privacy",
+        "termsOfServiceURL": "https://experts.co.il/terms",
+        "defaultPrompt": [
+          "מצא לי אינסטלטור מומלץ בחיפה",
+          "כמה עולה שיפוץ דירה בישראל?",
+          "Find a rated electrician in Tel Aviv"
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
 }
