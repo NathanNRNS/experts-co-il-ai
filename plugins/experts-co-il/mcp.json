@@ -3,14 +3,7 @@
   "mcpServers": {
     "experts-co-il": {
       "type": "streamable-http",
-      "url": "https://experts.co.il/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://experts.co.il/mcp"
     }
   }
 }
