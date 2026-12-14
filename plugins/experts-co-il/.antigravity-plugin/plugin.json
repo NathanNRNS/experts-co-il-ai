@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "experts-co-il",
+  "displayName": "Experts.co.il",
+  "version": "1.0.0",
+  "description": "Find local professionals in Israel by service and city, compare Google ratings and reviews, and check reported availability and sourced price ranges.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "מצא לי אינסטלטור בחיפה",
+    "Find an electrician in Tel Aviv and show recent review highlights.",
+    "What does it typically cost to repair an air conditioner in Israel?"
+  ],
+  "author": {
+    "name": "Experts",
+    "url": "https://experts.co.il"
+  },
+  "homepage": "https://experts.co.il/developers",
+  "license": "MIT",
+  "keywords": ["israel", "local-services", "hebrew", "professional-search"]
+}

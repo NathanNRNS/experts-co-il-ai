@@ -10,6 +10,8 @@ The hosted MCP endpoint is `https://experts.co.il/mcp` over Streamable HTTP with
 
 In Claude Code, add the extracted repository folder using `claude plugin marketplace add /path/to/marketplace-source` and install `experts-co-il@experts-co-il-marketplace` using `claude plugin install`. The repository also contains the Grok Build/Cursor plugin manifests and a root Gemini CLI extension manifest. Install the Gemini extension from the root folder with `gemini extensions install .`.
 
+In Antigravity CLI, install the local package with `agy plugin install ./plugins/experts-co-il` from the repository root.
+
 For other MCP clients, add the same endpoint as a remote HTTP server. The configuration samples cover Cline and OpenClaw. In OpenClaw, merge the MCP server entry into the gateway configuration and place the included skill in the configured skills directory.
 
 - [Install the MCP server in Kiro](https://kiro.dev/launch/mcp/add?name=experts-co-il&config=%7B%22url%22%3A%22https%3A%2F%2Fexperts.co.il%2Fmcp%22%7D)
