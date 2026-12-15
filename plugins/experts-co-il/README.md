@@ -2,6 +2,12 @@
 
 Experts helps people find local professionals in Israel. Search by service and city, see original Google ratings and review counts, check reported availability, and look up sourced category price ranges. People can open a profile to send a free inquiry on Experts.co.il. Experts receives a referral commission when a hire results from the site. The plugin includes search instructions and connects to the existing public directory.
 
-Try “מצא לי אינסטלטור בחיפה” or “Find an electrician in Tel Aviv and show recent review highlights.”
+To install in Claude Code, run `/plugin install experts-co-il --marketplace NathanNRNS/experts-co-il-ai`.
+
+## Example prompts
+
+- “מצא לי אינסטלטור בחיפה”
+- “Find an electrician in Tel Aviv and show recent review highlights.”
+- “כמה עולה ביקור חשמלאי?”
 
 The hosted MCP endpoint is `https://experts.co.il/mcp` over Streamable HTTP with no authentication. The plugin provides read access to public directory information. Tool inputs are transmitted to Experts.co.il. See the [developer documentation](https://experts.co.il/developers), [privacy policy](https://experts.co.il/privacy), [terms](https://experts.co.il/terms), and [support](https://experts.co.il/contact).

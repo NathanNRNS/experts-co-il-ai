@@ -13,5 +13,8 @@
     "hebrew",
     "professional-search"
   ],
-  "privacyPolicyUrl": "https://experts.co.il/privacy"
+  "privacyPolicyUrl": "https://experts.co.il/privacy",
+  "displayName": "Experts.co.il",
+  "repository": "https://github.com/NathanNRNS/experts-co-il-ai",
+  "icon": ".claude-plugin/icon.png"
 }
