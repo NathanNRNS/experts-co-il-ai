@@ -8,11 +8,13 @@ The hosted MCP endpoint is `https://experts.co.il/mcp` over Streamable HTTP with
 
 ## Installation
 
-In Claude Code, add the extracted repository folder using `claude plugin marketplace add /path/to/marketplace-source` and install `experts-co-il@experts-co-il-marketplace` using `claude plugin install`. The repository also contains the Grok Build/Cursor plugin manifests and a root Gemini CLI extension manifest. Install the Gemini extension from the root folder with `gemini extensions install .`.
+In Claude Code, run `claude plugin marketplace add NathanNRNS/experts-co-il-ai` and then `claude plugin install experts-co-il@experts-co-il-marketplace`. The repository also contains the Grok Build and Cursor plugin manifests.
+
+In Gemini CLI, run `gemini extensions install https://github.com/NathanNRNS/experts-co-il-ai`.
 
 In Antigravity CLI, install the local package with `agy plugin install ./plugins/experts-co-il` from the repository root.
 
-In Codex, add the extracted folder using `codex plugin marketplace add /path/to/marketplace-source` and install with `codex plugin add experts-co-il@experts-co-il-marketplace`.
+In Codex, run `codex plugin marketplace add NathanNRNS/experts-co-il-ai` and then `codex plugin add experts-co-il@experts-co-il-marketplace`.
 
 For other MCP clients, add the same endpoint as a remote HTTP server. The configuration samples cover Cline and OpenClaw. In OpenClaw, merge the MCP server entry into the gateway configuration and place the included skill in the configured skills directory.
 
