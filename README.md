@@ -25,3 +25,11 @@ For other MCP clients, add the same endpoint as a remote HTTP server. The config
 ## License
 
 The MIT license covers the installation manifests, configuration samples, and instructions in this repository. The Experts name and logo, the hosted service, its website source, and the directory data remain subject to their respective ownership and terms.
+
+## Discovery and compatibility
+
+The [MCP server card](https://experts.co.il/.well-known/mcp/server-card.json) and the [OpenAPI definition](https://experts.co.il/openapi.json) describe the public directory. The [A2A agent card](https://experts.co.il/.well-known/agent-card.json) identifies the JSON-RPC endpoint. With one service and an optional locality in Hebrew, the agent can return up to three profile links and a comparison page. A nationwide result does not confirm coverage in a requested town. Reported availability can change. Contact is initiated by the user on the profile.
+
+The plugin bundle follows its own version sequence. The server manifest tracks the hosted MCP API. A2A advertises its application and protocol versions separately.
+
+Run `python3 -B compatibility.py` with Python 3.10 or later to check the public version declarations and search policy. The checker reads official upstream release metadata on GitHub and returns test suggestions. It does not install remote code or look up professionals.

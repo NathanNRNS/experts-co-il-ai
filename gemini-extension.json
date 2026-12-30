@@ -1,6 +1,6 @@
 {
   "name": "experts-co-il",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Find rated local professionals in Israel through experts.co.il.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
